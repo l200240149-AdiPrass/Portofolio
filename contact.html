@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulir kontak untuk menghubungi Muhammad Adi Prasetyo">
+  <title>Kontak | Muhammad Adi Prasetyo</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22%233b82f6%22%3E%3Cpath%20d=%22M12%202L15%209H22L16%2014L19%2022L12%2017.5L5%2022L8%2014L2%209H9L12%202Z%22/%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo"><a href="index.html">Adi<span>.</span></a></div>
+      <nav aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="portfolio.html">Portofolio</a></li>
+          <li><a href="contact.html" class="active">Kontak</a></li>
+        </ul>
+      </nav>
+      <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Mode gelap/terang"><i class="fas fa-moon"></i></button>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <h1>Hubungi Saya</h1>
+        <p>Ada pertanyaan atau ingin berkolaborasi? Kirim pesan melalui formulir di bawah.</p>
+      </section>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div><strong>Email</strong><br>iprasadvan@gmail.com</div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div><strong>Telepon</strong><br>+62895428585976</div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div><strong>Lokasi</strong><br>Surakarta, Indonesisa</div>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/l200240149-AdiPrass" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.tiktok.com/@m.adiprass" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.instagram.com/m.adiprass/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap <span class="req">*</span></label>
+            <input type="text" id="nama" name="nama" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Alamat Email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="subjek">Subjek</label>
+            <input type="text" id="subjek" name="subjek">
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan <span class="req">*</span></label>
+            <textarea id="pesan" name="pesan" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
+          <p class="form-note">(Formulir ini hanya simulasi desain)</p>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Muhammad Adi Prasetyo. Mari terhubung!</p>
+    </footer>
+  </div>
+  <script src="darkmode.js"></script>
+</body>
+</html>
